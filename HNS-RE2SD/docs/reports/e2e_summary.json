@@ -1,0 +1,591 @@
+{
+ "steps": [
+  {
+   "step": "Inspections list loads",
+   "ok": true,
+   "detail": "h2 = Inspections"
+  },
+  {
+   "step": "Setup screen shows nominal preview",
+   "ok": true,
+   "detail": "14 preview rows"
+  },
+  {
+   "step": "Nominal preview values",
+   "ok": true,
+   "detail": "Nominal points | 100 | Section z (mm) | 5.0, 15.0, 25.0, 35.0, 45.0, 55.0, 65.0, 75.0, 85.0, 95.0 | Nominal radius (mm) | 25.0000 | Outward normal | (cos \u03b8, sin"
+  },
+  {
+   "step": "Export nominal CSV",
+   "ok": true,
+   "detail": "nominal_points.csv: 100 data rows"
+  },
+  {
+   "step": "Export nominal TXT",
+   "ok": true,
+   "detail": "nominal_points.txt: 100 data rows"
+  },
+  {
+   "step": "Import screen: no point mode preselected",
+   "ok": true,
+   "detail": "radio checked = [False, False, False]"
+  },
+  {
+   "step": "Import screen: no probe radius input shown before selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Import screen: warns NOT_EVALUATED until point mode selected",
+   "ok": true,
+   "detail": "No point mode selected: the inspection computes geometry only and the verdict will be NOT_EVALUATED (no PASS/FAIL)."
+  },
+  {
+   "step": "Real file preview: 100 accepted / 100 expected",
+   "ok": true,
+   "detail": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3"
+  },
+  {
+   "step": "Real file preview: SHA-256 matches file",
+   "ok": true,
+   "detail": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3"
+  },
+  {
+   "step": "Real file preview: no rejected rows block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Real file header metadata parsed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Probe-centre: radius input appears empty (no default)",
+   "ok": true,
+   "detail": "value=''"
+  },
+  {
+   "step": "Probe-centre: confirm checkbox enabled, unchecked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Probe-centre: warning that radius must be entered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Switching mode resets confirmation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Surface mode hides probe radius input",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Unconfirmed mode warning shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Confirm checkbox checked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "No unconfirmed warning after check",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Roll: first-point declaration hidden while start angle is blank",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Roll: declaration appears unchecked after entering a known start angle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Roll: first-point declaration can be checked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Roll: clearing the start angle hides the declaration again",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "ISO class defaults to h7",
+   "ok": true,
+   "detail": "h7"
+  },
+  {
+   "step": "ISO table box shows supplied range + IT values + honest source statement",
+   "ok": true,
+   "detail": "Supplied reference values for ISO 286 shaft class h (30 < D <= 50 mm); no ISO standard document was opened | Size step: over 30 up to 50 mm | h5 IT (\u00b5m)\th6 IT (\u00b5m)\th7 IT (\u00b5m)\th8 IT (\u00b5m)\th11 IT (\u00b5m) | 11\t16\t25\t39\t160 | Basis: i = 0.45 * D^(1"
+  },
+  {
+   "step": "Real file h7 verdict = FAIL",
+   "ok": true,
+   "detail": "FAIL"
+  },
+  {
+   "step": "Verdict reason: 29 outside [49.975000, 50.000000], first cause SEC 06 = 50.001493",
+   "ok": true,
+   "detail": "FAIL | PROVISIONAL | 29 checked diameter(s) outside [49.975000, 50.000000] mm by more than U = 0 um (worst margin -16.300 um); first cause: SEC 06 = 50.001493 mm. | PASS only if every per-section diameter and every available two-point diameter is within the sp"
+  },
+  {
+   "step": "PROVISIONAL badge shown (axial/roll conventions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Verdict banner states the 1e-6 mm comparison rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Verdict banner shows the full size criterion (not 'None')",
+   "ok": true,
+   "detail": "FAIL PROVISIONAL 29 checked diameter(s) outside [49.975000, 50.000000] mm by more than U = 0 um (worst margin -16.300 um); first cause: SEC 06 = 50.001493 mm. PASS only if every per-section diameter and every available two-point diameter is within the specified limits (size criterion; form/coaxialit"
+  },
+  {
+   "step": "Provisional reasons list axial and roll conventions",
+   "ok": true,
+   "detail": "Provisional conditions: | Axial translation is a convention ('first_section_convention'), not a measured end-face datum. | Roll about Z is fixed by convention (0 deg), not measured."
+  },
+  {
+   "step": "No import warnings for real file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Metrics: fitted D 49.99969, range 49.9750-50.0000, matched 100/100",
+   "ok": true,
+   "detail": "FITTED DIAMETER | 49.99969 mm | ACCEPTED RANGE | 49.9750 \u2013 50.0000 mm | TILT TOTAL | 0.00009\u00b0 | AXIS OFFSET | 0.00022 mm | RADIAL RMS | 4.638 \u00b5m | MATCHED POINTS | 100 / 100"
+  },
+  {
+   "step": "Tolerance band chart rendered",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Inspection created and opened",
+   "ok": true,
+   "detail": "INS_f1cb26d929c1"
+  },
+  {
+   "step": "3D WebGL canvas rendered",
+   "ok": true,
+   "detail": "1508x500"
+  },
+  {
+   "step": "Magnification slider updates (display only)",
+   "ok": true,
+   "detail": "Error magnification (display only): \u00d7120"
+  },
+  {
+   "step": "3D visibility toggles operable",
+   "ok": true,
+   "detail": "4 toggles"
+  },
+  {
+   "step": "Clicking a measured point in the 3D view selects it",
+   "ok": true,
+   "detail": "at (0.5, 0.5): Selected point: PT_050 | Section SEC_05 \u2192 nominal PT_050 | Raw measured XYZ (CMM): (20.2242, -14.6937, 45.0000) mm | Theoretical XYZ (part): (20.2254, -14.6946, 45.0000) mm | Corrected theoretical XYZ (CMM): (20.2256, -14.6946, 45"
+  },
+  {
+   "step": "Selected point shows theoretical, corrected XYZ, dX/dY/dZ and radial deviation",
+   "ok": true,
+   "detail": "Selected point: PT_050 | Section SEC_05 \u2192 nominal PT_050 | Raw measured XYZ (CMM): (20.2242, -14.6937, 45.0000) mm | Theoretical XYZ (part): (20.2254, -14.6946, 45.0000) mm | Corrected theoretical XYZ (CMM): (20.2256, -14.6946, 45.0000) mm | dX / dY / dZ (measured \u2212 corrected): (-0.00143, 0.00094, 0.00002) mm | Radial deviation "
+  },
+  {
+   "step": "Per-section diameters table has 10 sections",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "step": "Section diameters match expected values (SEC_01 49.99336 ... SEC_10 50.00754)",
+   "ok": true,
+   "detail": "SEC_01=49.99336, SEC_06=50.00149, SEC_10=50.00754"
+  },
+  {
+   "step": "Every section diameter shows PASS/FAIL badge",
+   "ok": true,
+   "detail": "PASS | PASS | PASS | PASS | PASS | FAIL | FAIL | FAIL | FAIL | FAIL"
+  },
+  {
+   "step": "Two-point diameters table has 50 pairs",
+   "ok": true,
+   "detail": "50"
+  },
+  {
+   "step": "Every two-point diameter shows PASS/FAIL badge",
+   "ok": true,
+   "detail": "PASS=26, FAIL=24"
+  },
+  {
+   "step": "Diameters tab shows overall result and PASS/FAIL totals",
+   "ok": true,
+   "detail": "Overall result | FAIL PROVISIONAL | Section diameters PASS / FAIL / INCONCLUSIVE | 5 / 5 / 0 | Two-point diameters PASS / FAIL / INCONCLUSIVE | 26 / 24 / 0"
+  },
+  {
+   "step": "Two-point diameters match expected values (PT_001/PT_006 50.00230, PT_004/PT_009 49.98544, PT_011/PT_016 50.00220)",
+   "ok": true,
+   "detail": "PT_001/PT_006=50.00230, PT_004/PT_009=49.98544, PT_011/PT_016=50.00220"
+  },
+  {
+   "step": "Two-point diameter range 49.981460 .. 50.016300",
+   "ok": true,
+   "detail": "49.981460 .. 50.016300"
+  },
+  {
+   "step": "Alignment tab: selected point mode surface / confirmed yes",
+   "ok": true,
+   "detail": "Probe & matching Selected point mode / confirmed surface / yes Compensation mode / basis surface / none (surface coordinates) Probe r applied 0 mm Diameter before / after"
+  },
+  {
+   "step": "Alignment tab: no probe compensation (surface basis / 0 mm)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Alignment tab: IJK vs fitted-normal comparison fields shown",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Alignment tab: ID cross-check 100 / 100",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Alignment tab: assumptions include 1e-6 mm rounding and completeness rule",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Equations really used and executed flowchart rendered on screen",
+   "ok": true,
+   "detail": "3352 chars equations, 958 chars flowchart"
+  },
+  {
+   "step": "Point table and deviation table both have 100 rows",
+   "ok": true,
+   "detail": "100 + 100"
+  },
+  {
+   "step": "Deviation table shows theoretical, corrected, measured XYZ, matched ID, dX/dY/dZ, radial deviation",
+   "ok": true,
+   "detail": "Line\tRaw ID\tMatched nominal ID\tTh X\tTh Y\tTh Z\tCorr X\tCorr Y\tCorr Z\tMeas X\tMeas Y\tMeas Z\tdX\tdY\tdZ\tRadial dev. (\u00b5m) | "
+  },
+  {
+   "step": "Point search filters (PT_051 -> 1 of 100)",
+   "ok": true,
+   "detail": "All sections | SEC_01 | SEC_02 | SEC_03 | SEC_04 | SEC_05 | SEC_06 | SEC_07 | SEC_08 | SEC_09 | SEC_10 | Flagged outliers only | 1 of 100 points"
+  },
+  {
+   "step": "Point row keeps raw values and matched theoretical/corrected XYZ + deviations (PT_051, SEC_06)",
+   "ok": true,
+   "detail": "56 | PT_051 | PT_051 | 25.0000 | 0.0000 | 55.0000 | 25.0002 | -0.0000 | 55.0000 | 25.0059 | 0.0000 | 55.0000 | 0.00570 | 0.00002 | -0.00000 | 5.70"
+  },
+  {
+   "step": "Section filter (SEC_06 -> 10 points)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Points CSV export has 100 rows and all required columns",
+   "ok": true,
+   "detail": "points_INS_f1cb26d929c1.csv: 100 data rows"
+  },
+  {
+   "step": "Points TXT export has 100 rows",
+   "ok": true,
+   "detail": "points_INS_f1cb26d929c1.txt: 26507 bytes"
+  },
+  {
+   "step": "PDF #1 (h7 FAIL) downloaded through browser",
+   "ok": true,
+   "detail": "real_file_h7_FAIL_eval1.pdf: 63339 bytes, suggested=HNS-RE2SD_INS_f1cb26d929c1.pdf"
+  },
+  {
+   "step": "PDF #1 text: FAIL (PROVISIONAL), h7 range 49.9750..50.0000, 29 values outside, first cause SEC 06, rounding rule, full criterion",
+   "ok": true,
+   "detail": "48030 chars of PDF text checked"
+  },
+  {
+   "step": "Download original file is byte-identical to source",
+   "ok": true,
+   "detail": "points_bruts_cylindricite_100pts.txt"
+  },
+  {
+   "step": "History shows evaluation #1 h7 FAIL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Re-evaluation #2 created with explicit custom +20/-25 um limits -> PASS",
+   "ok": true,
+   "detail": "New evaluation #2 created: PASS. Previous evaluations and original file are unchanged."
+  },
+  {
+   "step": "History table retains both evaluations (#1 FAIL h7, #2 PASS custom)",
+   "ok": true,
+   "detail": "#1 ISO h7 (U=0 \u00b5m) -> FAIL; #2 Custom -25/20 \u00b5m (U=0 \u00b5m) -> PASS"
+  },
+  {
+   "step": "Verdict reasons retained for both evaluations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Original and alternative evaluations shown side by side",
+   "ok": true,
+   "detail": "Original and alternative evaluations \u2014 side by side |  | Evaluation #1 is the original; later evaluations are immutable re-evaluations of the exact same imported raw coordinates (SHA-256 unchanged). |  | Comparison item\tEvaluation #1 (EVL_4"
+  },
+  {
+   "step": "PDF #2 (custom PASS) downloaded through browser",
+   "ok": true,
+   "detail": "real_file_custom_plus20_minus25_PASS_eval2.pdf: 62934 bytes, suggested=HNS-RE2SD_INS_f1cb26d929c1_eval2.pdf"
+  },
+  {
+   "step": "PDF #2 text: PASS (PROVISIONAL), custom -25/+20 um limits, 60 values within [49.975000, 50.020000], original FAIL evaluation retained",
+   "ok": true,
+   "detail": "47792 chars of PDF text checked"
+  },
+  {
+   "step": "PDF #1 re-download from history is a valid regenerated PDF (now with side-by-side comparison)",
+   "ok": true,
+   "detail": "63339 vs 63577 bytes"
+  },
+  {
+   "step": "Results screen after re-evaluation shows PASS (PROVISIONAL) with custom limits",
+   "ok": true,
+   "detail": "PASS | FITTED DIAMETER | 49.99969 mm | ACCEPTED RANGE | 49.9750 \u2013 50.0200 mm | TILT TOTAL | 0.00009\u00b0 | AXIS OFFSET | 0.00022 mm | RADIAL RMS | 4.638 \u00b5m | MATCHED POINTS | 100 / 100"
+  },
+  {
+   "step": "PASS reason references rounded limits [49.975000, 50.020000] and 60 checked diameters",
+   "ok": true,
+   "detail": "PASS | PROVISIONAL | All 60 checked diameters lie within [49.975000, 50.020000] mm with margin > U = 0 um. | PASS only if every per-section diameter and every available two-point diameter is within th"
+  },
+  {
+   "step": "Inspections list shows the real inspection (2 evaluations, latest PASS)",
+   "ok": true,
+   "detail": "id present=True"
+  },
+  {
+   "step": "Inspections list row: latest verdict PASS, evaluations 2",
+   "ok": true,
+   "detail": "INS_f1cb26d929c1 | Real CMM shaft D50x100 - points_bruts | PASSPROVISIONAL | points_bruts_cylindricite_100pts.txt | 50 / 100 mm | 2 | 2026-12-25T20:16:19+00:00"
+  },
+  {
+   "step": "Open from list restores results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Demo load does NOT auto-select point mode or probe radius",
+   "ok": true,
+   "detail": "radio checked = [False, False, False], probe radius input count = 0"
+  },
+  {
+   "step": "Demo run without point mode -> NOT_EVALUATED (no PASS/FAIL issued)",
+   "ok": true,
+   "detail": "NOT_EVALUATED: PROVISIONAL"
+  },
+  {
+   "step": "No tolerance band chart for NOT_EVALUATED",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Metric 'Accepted range' shows 'not issued'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "No browser console errors or uncaught page errors",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Stored record: original SHA-256 unchanged across evaluations",
+   "ok": true,
+   "detail": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3"
+  },
+  {
+   "step": "Stored evaluations: #1 NOT_PASS (FAIL), #2 PASS; fingerprints identical across evaluations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "step": "Stored evaluations carry no completeness defects (100 accepted, 0 rejected, 0 unmatched)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "screenshots": [
+  "01_inspections_list_start.png",
+  "02_setup_nominal.png",
+  "03_import_no_point_mode.png",
+  "04_import_real_file_preview.png",
+  "05_import_probe_centre_empty_radius.png",
+  "06_import_ready_to_run.png",
+  "07_results_h7_fail.png",
+  "08_results_3d_selected_point.png",
+  "09_results_diameters_tab.png",
+  "10_results_alignment_tab.png",
+  "11_results_point_table.png",
+  "12_history_after_eval1.png",
+  "13_history_reevaluation_pass.png",
+  "14_results_after_reeval_pass.png",
+  "15_inspections_list_after.png",
+  "16_import_demo_no_autoselect.png",
+  "17_results_demo_not_evaluated.png"
+ ],
+ "downloads": [
+  {
+   "name": "nominal_points.csv",
+   "rows": 100
+  },
+  {
+   "name": "nominal_points.txt",
+   "rows": 100
+  },
+  {
+   "name": "points_INS_f1cb26d929c1.csv",
+   "bytes": 26507
+  },
+  {
+   "name": "points_INS_f1cb26d929c1.txt",
+   "bytes": 26507
+  },
+  {
+   "name": "real_file_h7_FAIL_eval1.pdf",
+   "bytes": 63339,
+   "suggested": "HNS-RE2SD_INS_f1cb26d929c1.pdf"
+  },
+  {
+   "name": "real_file_custom_plus20_minus25_PASS_eval2.pdf",
+   "bytes": 62934,
+   "suggested": "HNS-RE2SD_INS_f1cb26d929c1_eval2.pdf"
+  }
+ ],
+ "console": [],
+ "inspection_id": "INS_f1cb26d929c1",
+ "selected_point_3d": "Selected point: PT_050 | Section SEC_05 \u2192 nominal PT_050 | Raw measured XYZ (CMM): (20.2242, -14.6937, 45.0000) mm | Theoretical XYZ (part): (20.2254, -14.6946, 45.0000) mm | Corrected theoretical XYZ (CMM): (20.2256, -14.6946, 45.0000) mm | dX / dY / dZ (measured \u2212 corrected): (-0.00143, 0.00094, 0.00002) mm | Radial deviation from theoretical surface: -1.706 \u00b5m | Aligned/compensated part XYZ: (20.2240, -14.6937, 45.0000) mm | Radial: 24.99829 mm | e_rad: -1.553 \u00b5m",
+ "section_diameters_ui": [
+  [
+   "SEC_01",
+   "49.99336",
+   "PASS"
+  ],
+  [
+   "SEC_02",
+   "49.99142",
+   "PASS"
+  ],
+  [
+   "SEC_03",
+   "49.99487",
+   "PASS"
+  ],
+  [
+   "SEC_04",
+   "49.99639",
+   "PASS"
+  ],
+  [
+   "SEC_05",
+   "49.99837",
+   "PASS"
+  ],
+  [
+   "SEC_06",
+   "50.00149",
+   "FAIL"
+  ],
+  [
+   "SEC_07",
+   "50.00264",
+   "FAIL"
+  ],
+  [
+   "SEC_08",
+   "50.00431",
+   "FAIL"
+  ],
+  [
+   "SEC_09",
+   "50.00654",
+   "FAIL"
+  ],
+  [
+   "SEC_10",
+   "50.00754",
+   "FAIL"
+  ]
+ ],
+ "two_point_extremes_ui": [
+  49.98146,
+  50.0163
+ ],
+ "demo_not_evaluated_id": "INS_d45e226ff8f3",
+ "api_record": {
+  "id": "INS_f1cb26d929c1",
+  "filename": "points_bruts_cylindricite_100pts.txt",
+  "sha256": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3",
+  "verdict": "PASS",
+  "evaluations": [
+   {
+    "sequence": 1,
+    "verdict": "FAIL",
+    "tolerance": {
+     "kind": "iso_h",
+     "grade": "h7",
+     "iso_table_verified": true,
+     "upper_deviation_um": null,
+     "lower_deviation_um": null,
+     "uncertainty_um": 0.0,
+     "include_fitted_diameter": false,
+     "criterion": null
+    },
+    "input_sha256": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3",
+    "records_fingerprint": "cf123ed16c1ed64b67f21558c282879106fd6ea9a62b8aee8d63430031ed76c5",
+    "records_fingerprint_unchanged": true,
+    "provisional": true,
+    "completeness_issues": [],
+    "reason": "29 checked diameter(s) outside [49.975000, 50.000000] mm by more than U = 0 um (worst margin -16.300 um); first cause: SEC 06 = 50.001493 mm.",
+    "n_checked": 60
+   },
+   {
+    "sequence": 2,
+    "verdict": "PASS",
+    "tolerance": {
+     "kind": "custom",
+     "grade": null,
+     "iso_table_verified": false,
+     "upper_deviation_um": 20.0,
+     "lower_deviation_um": -25.0,
+     "uncertainty_um": 0.0,
+     "include_fitted_diameter": false,
+     "criterion": null
+    },
+    "input_sha256": "f927b747a782ed4566e01ff654804b90504376d264f4463eed5e45b1510442a3",
+    "records_fingerprint": "cf123ed16c1ed64b67f21558c282879106fd6ea9a62b8aee8d63430031ed76c5",
+    "records_fingerprint_unchanged": true,
+    "provisional": true,
+    "completeness_issues": [],
+    "reason": "All 60 checked diameters lie within [49.975000, 50.020000] mm with margin > U = 0 um.",
+    "n_checked": 60
+   }
+  ]
+ }
+}

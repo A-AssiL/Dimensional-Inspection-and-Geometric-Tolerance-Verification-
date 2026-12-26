@@ -1,0 +1,9 @@
+# Test dependencies (includes runtime requirements).
+-r requirements.txt
+pytest==9.2.0
+httpx==0.28.1
+pymupdf==2.2
+
+# For the optional real-browser end-to-end script (tests_e2e/e2e_real_file.py):
+#   pip install playwright==1.65.3
+#   playwright install chromium

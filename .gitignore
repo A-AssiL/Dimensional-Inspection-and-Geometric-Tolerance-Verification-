@@ -1,0 +1,30 @@
+# Workspace-level rules (if git is initialized in Ben-youcef/).
+# Project-specific rules are in HNS-RE2SD/.gitignore.
+
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+*.tsbuildinfo
+
+# Local runtime data for the project
+HNS-RE2SD/data/
+
+# Logs / temp
+*.log
+*.tmp
+
+# OS / editor / IDE
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
